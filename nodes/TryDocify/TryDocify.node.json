@@ -1,5 +1,5 @@
 {
-	"node": "n8n-nodes-trydocify.tryDocify",
+	"node": "@trydocify/n8n-nodes-trydocify.tryDocify",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development", "Utility"],

@@ -1,4 +1,4 @@
-# n8n-nodes-trydocify
+# @trydocify/n8n-nodes-trydocify
 
 An [n8n](https://n8n.io) community node for [TryDocify](https://trydocify.com), the JSON to PDF API.
 Generate invoice, receipt, certificate and report PDFs inside your workflows and pass them to Gmail,
@@ -9,7 +9,7 @@ Google Drive, Slack or any node that takes a file.
 ## Installation
 
 Follow the [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/):
-in n8n, open **Settings → Community Nodes → Install** and enter `n8n-nodes-trydocify`.
+in n8n, open **Settings → Community Nodes → Install** and enter `@trydocify/n8n-nodes-trydocify`.
 
 ## Credentials
 

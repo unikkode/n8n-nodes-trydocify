@@ -1,5 +1,5 @@
 {
-  "name": "n8n-nodes-trydocify",
+  "name": "@trydocify/n8n-nodes-trydocify",
   "version": "0.1.0",
   "description": "n8n community node for TryDocify, the JSON to PDF API: generate invoice, receipt and report PDFs in your workflows.",
   "license": "MIT",
@@ -36,6 +36,9 @@
   "files": [
     "dist"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "n8n": {
     "n8nNodesApiVersion": 1,
     "strict": true,
